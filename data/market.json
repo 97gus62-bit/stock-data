@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 07:17 KST",
+  "updated_at": "2026-12-04 07:45 KST",
   "source": "Yahoo Finance (yfinance)",
   "items": {
     "066570.KS": {
@@ -87,8 +87,8 @@
       "close": 24773.02,
       "prev_close": 24689.01,
       "change_pct": 0.34,
-      "volume": 9924859000,
-      "avg_volume_20d": 9919086950,
+      "volume": 9976972000,
+      "avg_volume_20d": 9921692600,
       "close_5d": [
         24129.5,
         24479.21,
