@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 08:00 KST",
+  "updated_at": "2026-12-04 08:11 KST",
   "source": "Yahoo Finance (yfinance)",
   "items": {
     "066570.KS": {
@@ -138,39 +138,39 @@
     "ES=F": {
       "name": "S&P500 선물",
       "date": "2026-12-03",
-      "open": 7410.25,
-      "high": 7432.25,
-      "low": 7315.5,
-      "close": 7411.0,
+      "open": 7413.5,
+      "high": 7420.25,
+      "low": 7413.25,
+      "close": 7420.0,
       "prev_close": 7414.75,
-      "change_pct": -0.05,
-      "volume": 1452751,
-      "avg_volume_20d": 1995455,
+      "change_pct": 0.07,
+      "volume": 775,
+      "avg_volume_20d": 1922856,
       "close_5d": [
         7308.25,
         7351.0,
         7415.25,
         7414.75,
-        7411.0
+        7420.0
       ]
     },
     "NQ=F": {
       "name": "나스닥 선물",
       "date": "2026-12-03",
-      "open": 27481.0,
-      "high": 27792.75,
-      "low": 27012.0,
-      "close": 27655.75,
+      "open": 27676.5,
+      "high": 27713.25,
+      "low": 27662.5,
+      "close": 27704.25,
       "prev_close": 27415.0,
-      "change_pct": 0.88,
-      "volume": 820895,
-      "avg_volume_20d": 885923,
+      "change_pct": 1.06,
+      "volume": 538,
+      "avg_volume_20d": 844905,
       "close_5d": [
         26765.0,
         27100.5,
         27563.25,
         27415.0,
-        27655.75
+        27704.25
       ]
     },
     "KRW=X": {
