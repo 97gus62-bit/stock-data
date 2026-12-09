@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 17:41 KST",
+  "updated_at": "2026-12-09 17:49 KST",
   "source": "Yahoo Finance (yfinance)",
   "items": {
     "066570.KS": {
@@ -11,8 +11,8 @@
       "close": 149000.0,
       "prev_close": 152100.0,
       "change_pct": -2.04,
-      "volume": 620568,
-      "avg_volume_20d": 698707,
+      "volume": 621970,
+      "avg_volume_20d": 698777,
       "close_5d": [
         164000.0,
         152500.0,
@@ -141,17 +141,17 @@
       "open": 7253.5,
       "high": 7253.5,
       "low": 7212.0,
-      "close": 7225.25,
+      "close": 7227.0,
       "prev_close": 7261.5,
-      "change_pct": -0.5,
-      "volume": 95217,
-      "avg_volume_20d": 1789854,
+      "change_pct": -0.48,
+      "volume": 96341,
+      "avg_volume_20d": 1789910,
       "close_5d": [
         7415.5,
         7305.0,
         7231.25,
         7261.5,
-        7225.25
+        7227.0
       ]
     },
     "NQ=F": {
@@ -160,17 +160,17 @@
       "open": 26692.75,
       "high": 26692.75,
       "low": 26385.75,
-      "close": 26462.75,
+      "close": 26469.25,
       "prev_close": 26713.0,
-      "change_pct": -0.94,
-      "volume": 88839,
-      "avg_volume_20d": 823317,
+      "change_pct": -0.91,
+      "volume": 89430,
+      "avg_volume_20d": 823347,
       "close_5d": [
         27656.5,
         26937.75,
         26490.75,
         26713.0,
-        26462.75
+        26469.25
       ]
     },
     "KRW=X": {
@@ -179,9 +179,9 @@
       "open": 1318.1,
       "high": 1325.48,
       "low": 1316.98,
-      "close": 1320.11,
+      "close": 1319.91,
       "prev_close": 1311.71,
-      "change_pct": 0.64,
+      "change_pct": 0.63,
       "volume": 0,
       "avg_volume_20d": 0,
       "close_5d": [
@@ -189,7 +189,7 @@
         1316.39,
         1315.91,
         1311.71,
-        1320.11
+        1319.91
       ]
     },
     "^TNX": {
