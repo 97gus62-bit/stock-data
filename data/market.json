@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 07:11 KST",
+  "updated_at": "2026-12-14 07:30 KST",
   "source": "Yahoo Finance (yfinance)",
   "items": {
     "066570.KS": {
@@ -177,11 +177,11 @@
       "name": "원/달러 환율",
       "date": "2026-12-13",
       "open": 1323.7,
-      "high": 1324.97,
+      "high": 1325.2,
       "low": 1323.7,
-      "close": 1324.97,
+      "close": 1324.65,
       "prev_close": 1325.91,
-      "change_pct": -0.07,
+      "change_pct": -0.1,
       "volume": 0,
       "avg_volume_20d": 0,
       "close_5d": [
@@ -189,7 +189,7 @@
         1317.26,
         1317.1,
         1325.91,
-        1324.97
+        1324.65
       ]
     },
     "^TNX": {
