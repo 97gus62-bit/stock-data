@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 18:53 KST",
+  "updated_at": "2026-12-14 19:27 KST",
   "source": "Yahoo Finance (yfinance)",
   "items": {
     "066570.KS": {
@@ -11,8 +11,8 @@
       "close": 151600.0,
       "prev_close": 145700.0,
       "change_pct": 4.05,
-      "volume": 445352,
-      "avg_volume_20d": 752461,
+      "volume": 446653,
+      "avg_volume_20d": 752526,
       "close_5d": [
         152100.0,
         149000.0,
@@ -141,17 +141,17 @@
       "open": 7099.0,
       "high": 7134.0,
       "low": 7090.0,
-      "close": 7108.25,
+      "close": 7100.0,
       "prev_close": 7068.75,
-      "change_pct": 0.56,
-      "volume": 92285,
-      "avg_volume_20d": 1819085,
+      "change_pct": 0.44,
+      "volume": 98037,
+      "avg_volume_20d": 1819372,
       "close_5d": [
         7261.5,
         7264.25,
         7053.0,
         7068.75,
-        7108.25
+        7100.0
       ]
     },
     "NQ=F": {
@@ -160,26 +160,26 @@
       "open": 26472.0,
       "high": 26560.0,
       "low": 26329.25,
-      "close": 26426.5,
+      "close": 26391.5,
       "prev_close": 26322.5,
-      "change_pct": 0.4,
-      "volume": 65372,
-      "avg_volume_20d": 823369,
+      "change_pct": 0.26,
+      "volume": 67945,
+      "avg_volume_20d": 823498,
       "close_5d": [
         26713.0,
         26884.25,
         26015.0,
         26322.5,
-        26426.5
+        26391.5
       ]
     },
     "KRW=X": {
       "name": "원/달러 환율",
       "date": "2026-12-14",
       "open": 1323.7,
-      "high": 1327.41,
+      "high": 1327.61,
       "low": 1318.08,
-      "close": 1326.8,
+      "close": 1326.82,
       "prev_close": 1325.91,
       "change_pct": 0.07,
       "volume": 0,
@@ -189,7 +189,7 @@
         1317.26,
         1317.1,
         1325.91,
-        1326.8
+        1326.82
       ]
     },
     "^TNX": {
