@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 07:19 KST",
+  "updated_at": "2026-12-16 07:41 KST",
   "source": "Yahoo Finance (yfinance)",
   "items": {
     "066570.KS": {
@@ -87,8 +87,8 @@
       "close": 23106.43,
       "prev_close": 23308.75,
       "change_pct": -0.87,
-      "volume": 8677217000,
-      "avg_volume_20d": 9632127350,
+      "volume": 8690359000,
+      "avg_volume_20d": 9632784450,
       "close_5d": [
         24063.38,
         23334.34,
@@ -144,7 +144,7 @@
       "close": 6963.75,
       "prev_close": 6991.75,
       "change_pct": -0.4,
-      "volume": 2327502,
+      "volume": 2327510,
       "avg_volume_20d": 1960846,
       "close_5d": [
         7264.25,
@@ -163,7 +163,7 @@
       "close": 26055.25,
       "prev_close": 25987.25,
       "change_pct": 0.26,
-      "volume": 723067,
+      "volume": 723068,
       "avg_volume_20d": 845427,
       "close_5d": [
         26884.25,
@@ -179,7 +179,7 @@
       "open": 1324.13,
       "high": 1344.98,
       "low": 1322.88,
-      "close": 1340.08,
+      "close": 1340.16,
       "prev_close": 1323.32,
       "change_pct": 1.27,
       "volume": 0,
@@ -189,7 +189,7 @@
         1317.1,
         1325.91,
         1323.32,
-        1340.08
+        1340.16
       ]
     },
     "^TNX": {
