@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 17:17 KST",
+  "updated_at": "2026-12-17 17:54 KST",
   "source": "Yahoo Finance (yfinance)",
   "items": {
     "066570.KS": {
@@ -11,8 +11,8 @@
       "close": 161500.0,
       "prev_close": 149800.0,
       "change_pct": 7.81,
-      "volume": 1093825,
-      "avg_volume_20d": 778618,
+      "volume": 1096753,
+      "avg_volume_20d": 778764,
       "close_5d": [
         145700.0,
         151600.0,
@@ -139,38 +139,38 @@
       "name": "S&P500 선물",
       "date": "2026-12-17",
       "open": 7041.0,
-      "high": 7089.5,
+      "high": 7099.0,
       "low": 7029.25,
-      "close": 7082.25,
+      "close": 7097.75,
       "prev_close": 6972.25,
-      "change_pct": 1.58,
-      "volume": 109297,
-      "avg_volume_20d": 1716025,
+      "change_pct": 1.8,
+      "volume": 121048,
+      "avg_volume_20d": 1716613,
       "close_5d": [
         7068.75,
         6991.75,
         6899.0,
         6972.25,
-        7082.25
+        7097.75
       ]
     },
     "NQ=F": {
       "name": "나스닥 선물",
       "date": "2026-12-17",
       "open": 26588.5,
-      "high": 26882.75,
+      "high": 26912.25,
       "low": 26500.5,
-      "close": 26831.5,
+      "close": 26907.75,
       "prev_close": 26249.0,
-      "change_pct": 2.22,
-      "volume": 79820,
-      "avg_volume_20d": 733114,
+      "change_pct": 2.51,
+      "volume": 84874,
+      "avg_volume_20d": 733367,
       "close_5d": [
         26322.5,
         25987.25,
         25748.5,
         26249.0,
-        26831.5
+        26907.75
       ]
     },
     "KRW=X": {
@@ -178,10 +178,10 @@
       "date": "2026-12-17",
       "open": 1354.65,
       "high": 1355.3,
-      "low": 1344.38,
-      "close": 1347.78,
+      "low": 1344.18,
+      "close": 1345.7,
       "prev_close": 1340.89,
-      "change_pct": 0.51,
+      "change_pct": 0.36,
       "volume": 0,
       "avg_volume_20d": 0,
       "close_5d": [
@@ -189,7 +189,7 @@
         1323.32,
         1323.24,
         1340.89,
-        1347.78
+        1345.7
       ]
     },
     "^TNX": {
