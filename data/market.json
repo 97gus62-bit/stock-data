@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 16:58 KST",
+  "updated_at": "2026-12-17 17:17 KST",
   "source": "Yahoo Finance (yfinance)",
   "items": {
     "066570.KS": {
@@ -11,8 +11,8 @@
       "close": 161500.0,
       "prev_close": 149800.0,
       "change_pct": 7.81,
-      "volume": 1090487,
-      "avg_volume_20d": 778451,
+      "volume": 1093825,
+      "avg_volume_20d": 778618,
       "close_5d": [
         145700.0,
         151600.0,
@@ -139,38 +139,38 @@
       "name": "S&P500 선물",
       "date": "2026-12-17",
       "open": 7041.0,
-      "high": 7089.25,
+      "high": 7089.5,
       "low": 7029.25,
-      "close": 7078.0,
+      "close": 7082.25,
       "prev_close": 6972.25,
-      "change_pct": 1.52,
-      "volume": 104821,
-      "avg_volume_20d": 1715802,
+      "change_pct": 1.58,
+      "volume": 109297,
+      "avg_volume_20d": 1716025,
       "close_5d": [
         7068.75,
         6991.75,
         6899.0,
         6972.25,
-        7078.0
+        7082.25
       ]
     },
     "NQ=F": {
       "name": "나스닥 선물",
       "date": "2026-12-17",
       "open": 26588.5,
-      "high": 26885.0,
+      "high": 26882.75,
       "low": 26500.5,
-      "close": 26816.75,
+      "close": 26831.5,
       "prev_close": 26249.0,
-      "change_pct": 2.16,
-      "volume": 77796,
-      "avg_volume_20d": 733013,
+      "change_pct": 2.22,
+      "volume": 79820,
+      "avg_volume_20d": 733114,
       "close_5d": [
         26322.5,
         25987.25,
         25748.5,
         26249.0,
-        26816.75
+        26831.5
       ]
     },
     "KRW=X": {
@@ -179,9 +179,9 @@
       "open": 1354.65,
       "high": 1355.3,
       "low": 1344.38,
-      "close": 1346.79,
+      "close": 1347.78,
       "prev_close": 1340.89,
-      "change_pct": 0.44,
+      "change_pct": 0.51,
       "volume": 0,
       "avg_volume_20d": 0,
       "close_5d": [
@@ -189,7 +189,7 @@
         1323.32,
         1323.24,
         1340.89,
-        1346.79
+        1347.78
       ]
     },
     "^TNX": {
