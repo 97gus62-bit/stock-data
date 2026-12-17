@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 07:03 KST",
+  "updated_at": "2026-12-18 07:38 KST",
   "source": "Yahoo Finance (yfinance)",
   "items": {
     "066570.KS": {
@@ -68,8 +68,8 @@
       "close": 7196.6,
       "prev_close": 6974.08,
       "change_pct": 3.19,
-      "volume": 3696778000,
-      "avg_volume_20d": 5410366900,
+      "volume": 3752076000,
+      "avg_volume_20d": 5413131800,
       "close_5d": [
         7066.17,
         6984.58,
@@ -87,8 +87,8 @@
       "close": 24420.18,
       "prev_close": 23448.5,
       "change_pct": 4.14,
-      "volume": 8353071000,
-      "avg_volume_20d": 9692162550,
+      "volume": 8404252000,
+      "avg_volume_20d": 9694721600,
       "close_5d": [
         23587.96,
         23308.75,
@@ -106,8 +106,8 @@
       "close": 48973.79,
       "prev_close": 47916.42,
       "change_pct": 2.21,
-      "volume": 787940555,
-      "avg_volume_20d": 688816527,
+      "volume": 806326016,
+      "avg_volume_20d": 689735800,
       "close_5d": [
         48993.88,
         48499.55,
@@ -139,38 +139,38 @@
       "name": "S&P500 선물",
       "date": "2026-12-17",
       "open": 7041.0,
-      "high": 7276.75,
+      "high": 7276.5,
       "low": 7029.25,
-      "close": 7254.0,
+      "close": 7247.5,
       "prev_close": 6972.25,
-      "change_pct": 4.04,
-      "volume": 1806290,
-      "avg_volume_20d": 1800875,
+      "change_pct": 3.95,
+      "volume": 1809700,
+      "avg_volume_20d": 1801045,
       "close_5d": [
         7068.75,
         6991.75,
         6899.0,
         6972.25,
-        7254.0
+        7247.5
       ]
     },
     "NQ=F": {
       "name": "나스닥 선물",
       "date": "2026-12-17",
       "open": 26588.5,
-      "high": 27724.0,
+      "high": 27721.0,
       "low": 26500.5,
-      "close": 27565.0,
+      "close": 27545.25,
       "prev_close": 26249.0,
-      "change_pct": 5.01,
-      "volume": 650223,
-      "avg_volume_20d": 761635,
+      "change_pct": 4.94,
+      "volume": 651255,
+      "avg_volume_20d": 761686,
       "close_5d": [
         26322.5,
         25987.25,
         25748.5,
         26249.0,
-        27565.0
+        27545.25
       ]
     },
     "KRW=X": {
@@ -179,9 +179,9 @@
       "open": 1354.65,
       "high": 1355.3,
       "low": 1338.97,
-      "close": 1340.0,
+      "close": 1339.85,
       "prev_close": 1340.89,
-      "change_pct": -0.07,
+      "change_pct": -0.08,
       "volume": 0,
       "avg_volume_20d": 0,
       "close_5d": [
@@ -189,7 +189,7 @@
         1323.32,
         1323.24,
         1340.89,
-        1340.0
+        1339.85
       ]
     },
     "^TNX": {
